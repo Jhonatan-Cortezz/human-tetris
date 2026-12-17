@@ -18,7 +18,7 @@ Run it with `open index.html`, or `python3 -m http.server 8000`. There are no te
 
 Do not fix these unless asked, including as a side effect of other work:
 
-- Resuming from pause leaves the "PAUSA" overlay visible (`togglePause`).
+- None at the moment.
 
 ## Values that must stay in sync
 
