@@ -252,6 +252,8 @@ function loop(ts) {
       lockPiece();
     }
   }
+  // endGame() can't cancel the frame that is currently running
+  if (gameOver) return;
   draw();
   animId = requestAnimationFrame(loop);
 }
